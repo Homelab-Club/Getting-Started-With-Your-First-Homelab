@@ -1,6 +1,5 @@
 # Getting-Started-With-Your-First-Homelab
-<img width="1024" height="1536" alt="BookCover" src="https://github.com/user-attachments/assets/e216383c-143d-4667-aeca-fc75c21c2c9d" />
-
+<img width="352" height="562 alt="BookCover" src="https://github.com/user-attachments/assets/e216383c-143d-4667-aeca-fc75c21c2c9d" />
 
 # Getting Started With Your First Homelab
 
