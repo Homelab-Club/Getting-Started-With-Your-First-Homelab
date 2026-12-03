@@ -1,0 +1,8 @@
+Project 1 Find the IP address of UbuntuLab01 (log in on the VM console as labuser):
+ip addr
+
+Project 1 Connect to UbuntuLab01 with SSH (PowerShell on your computer):
+ssh labuser@<VM-IP>
+
+Project 1 Update the system right after installation (UbuntuLab01):
+sudo apt update && sudo apt upgrade -y
